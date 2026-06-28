@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, Audrey!</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Pacifico&family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: #b8aa9e;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        font-family: "Fredoka One", cursive;
+      }
+
+      .hero {
+        position: relative;
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow: hidden;
+        padding: 10vh 20px;
+      }
+
+      .bg-rainbow {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+      }
+
+      .content {
+        position: relative;
+        z-index: 10;
+        text-align: center;
+        max-width: 800px;
+        width: 100%;
+      }
+
+      .eyebrow {
+        font-family: "Righteous", cursive;
+        letter-spacing: 0.25em;
+        font-size: clamp(0.75rem, 2vw, 1rem);
+        color: #3d2b1f;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+        opacity: 0.7;
+      }
+
+      .happy {
+        font-family: "Fredoka One", cursive;
+        font-size: clamp(4.8rem, 11vw, 7rem);
+        line-height: 1;
+        color: #f0e6d2;
+        text-shadow:
+          3px 3px 0 #c1392b,
+          6px 6px 0 #e8a838,
+          9px 9px 0 #4a9b8e,
+          12px 12px 0 #3d5a9e,
+          14px 14px 0 #6b3d7a;
+        letter-spacing: 0.04em;
+        display: block;
+      }
+
+      .birthday {
+        font-family: "Fredoka One", cursive;
+        font-size: clamp(4.4rem, 10vw, 6.2rem);
+        line-height: 1;
+        color: #f0e6d2;
+        text-shadow:
+          3px 3px 0 #c1392b,
+          6px 6px 0 #e8a838,
+          9px 9px 0 #4a9b8e,
+          12px 12px 0 #3d5a9e,
+          14px 14px 0 #6b3d7a;
+        letter-spacing: 0.04em;
+        display: block;
+        margin-bottom: 10px;
+      }
+
+      .name {
+        font-family: "Pacifico", cursive;
+        font-size: clamp(5.5rem, 14vw, 9rem);
+        color: #f0e6d2;
+        text-shadow:
+          3px 3px 0 #c1392b,
+          6px 6px 0 #e8a838,
+          9px 9px 0 #4a9b8e,
+          12px 12px 0 #3d5a9e,
+          14px 14px 0 #6b3d7a;
+        display: block;
+        line-height: 1.1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <svg
+        class="bg-rainbow"
+        viewBox="0 0 800 900"
+        preserveAspectRatio="xMidYMid slice"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M 0 -60 L 0 500 Q 0 700 400 700 Q 800 700 800 500 L 800 -60"
+          fill="none"
+          stroke="#7a4a8e"
+          stroke-width="300"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M 0 -60 L 0 500 Q 0 700 400 700 Q 800 700 800 500 L 800 -60"
+          fill="none"
+          stroke="#3d5a9e"
+          stroke-width="250"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M 0 -60 L 0 500 Q 0 700 400 700 Q 800 700 800 500 L 800 -60"
+          fill="none"
+          stroke="#4a9b8e"
+          stroke-width="200"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M 0 -60 L 0 500 Q 0 700 400 700 Q 800 700 800 500 L 800 -60"
+          fill="none"
+          stroke="#e8c855"
+          stroke-width="150"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M 0 -60 L 0 500 Q 0 700 400 700 Q 800 700 800 500 L 800 -60"
+          fill="none"
+          stroke="#d4722a"
+          stroke-width="100"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M 0 -60 L 0 500 Q 0 700 400 700 Q 800 700 800 500 L 800 -60"
+          fill="none"
+          stroke="#b83228"
+          stroke-width="50"
+          stroke-linejoin="round"
+        />
+      </svg>
+
+      <div class="content">
+        <p class="eyebrow">✦ wishing you the grooviest day ✦</p>
+        <span class="happy">Happy</span>
+        <span class="birthday">Birthday,</span>
+        <span class="name">Audrey!</span>
+      </div>
+    </div>
+  </body>
+</html>
